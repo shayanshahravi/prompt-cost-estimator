@@ -1,0 +1,22 @@
+{
+  "OpenAI: gpt-4o": {
+    "tokenizer": "openai-gpt",
+    "input_cost_per_million": 5.00,
+    "output_cost_per_million": 15.00
+  },
+  "Google: gemini-1.5-pro": {
+    "tokenizer": "google/gemini-1.5-pro-latest",
+    "input_cost_per_million": 3.50,
+    "output_cost_per_million": 10.50
+  },
+  "Google: gemini-1.5-flash": {
+    "tokenizer": "google/gemini-1.5-flash-latest",
+    "input_cost_per_million": 0.35,
+    "output_cost_per_million": 1.05
+  },
+  "DeepSeek: deepseek-coder-v2": {
+    "tokenizer": "deepseek-ai/deepseek-coder-v2-lite-instruct",
+    "input_cost_per_million": 0.14,
+    "output_cost_per_million": 0.28
+  }
+}
